@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MoneyFlow 支援 / Support</title>
+<meta name="description" content="MoneyFlow 的常見問題與聯絡方式。">
+<style>
+  :root {
+    --bg: #f2f8f0; --card: #ffffff; --text: #14231a;
+    --muted: #5c6f62; --accent: #2f9e44; --hair: #dbe8dd;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101613; --card: #18211c; --text: #e8f0ea;
+      --muted: #93a89a; --accent: #5fd07a; --hair: #26332b;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 2rem 1.25rem 4rem;
+    background: var(--bg); color: var(--text);
+    font: 16px/1.75 -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 44rem; margin: 0 auto; }
+  header { text-align: center; margin-bottom: 2.5rem; }
+  .mark {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 64px; height: 64px; border-radius: 16px;
+    background: var(--accent); color: #fff; font-size: 32px; margin-bottom: .75rem;
+  }
+  h1 { font-size: 1.6rem; margin: 0 0 .25rem; letter-spacing: -.01em; }
+  .sub { color: var(--muted); font-size: .95rem; margin: 0; }
+  .lang { text-align: center; margin: 0 0 2.5rem; font-size: .95rem; }
+  .lang a { color: var(--accent); text-decoration: none; }
+  .lang a:hover { text-decoration: underline; }
+  section {
+    background: var(--card); border: 1px solid var(--hair);
+    border-radius: 16px; padding: 1.5rem 1.5rem .25rem; margin-bottom: 1.25rem;
+  }
+  .contact { border-left: 4px solid var(--accent); }
+  h2 { font-size: 1.05rem; margin: 1.5rem 0 .5rem; }
+  section > h2:first-child { margin-top: .25rem; }
+  p, ul { margin: 0 0 1.25rem; }
+  ul { padding-left: 1.25rem; }
+  li { margin-bottom: .4rem; }
+  a { color: var(--accent); }
+  hr { border: 0; border-top: 1px solid var(--hair); margin: 3rem 0; }
+  footer { text-align: center; color: var(--muted); font-size: .85rem; margin-top: 2.5rem; }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <div class="mark">🌿</div>
+  <h1>MoneyFlow 支援</h1>
+  <p class="sub">有問題、有建議，或想告訴我們哪裡不好用，都歡迎來信。</p>
+</header>
+
+<p class="lang"><a href="#english">In English ↓</a></p>
+
+<section class="contact">
+  <h2>聯絡我們</h2>
+  <p>來信：<a href="mailto:twithmemmh@gmail.com">twithmemmh@gmail.com</a></p>
+  <p>信裡如果能附上你的 iOS 版本與 App 版本（設定 → 關於 → 版本），會幫我們省下很多來回。</p>
+</section>
+
+<section>
+  <h2>常見問題</h2>
+
+  <h2 style="font-size:.98rem">我的資料存在哪裡？會不會被看到？</h2>
+  <p>資料存在你自己的裝置，並透過你自己的 iCloud 帳號在你的裝置之間同步。那份資料在 Apple 的 CloudKit 私有資料庫裡，由你的 Apple ID 保護——開發者沒有任何存取途徑，我們讀不到、匯不出，也無從得知你是否在使用這個 App。詳見<a href="./">隱私政策</a>。</p>
+
+  <h2 style="font-size:.98rem">換手機、或不小心刪掉 App，資料會不會不見？</h2>
+  <p>不會。只要新裝置登入同一個 iCloud 帳號，打開 App 稍等片刻，帳本就會回來。</p>
+
+  <h2 style="font-size:.98rem">兩台裝置的資料沒有同步？</h2>
+  <p>先確認兩台都登入了同一個 iCloud 帳號（設定 → 最上方你的名字），而且 iCloud 是開著的。剛裝好的裝置第一次同步需要一點時間，網路不穩時會更久。若等了很久仍然沒有，把 App 完全關掉再打開一次。</p>
+
+  <h2 style="font-size:.98rem">為什麼多幣別的資產不會自動換算成台幣？</h2>
+  <p>因為換算需要即時匯率，那表示 App 得去跟第三方服務要資料。我們選擇不做任何對外連線，所以淨值改成依幣別分開小計——寧可少一個方便的功能，不要多一條資料出去的路。</p>
+
+  <h2 style="font-size:.98rem">信用卡可以當作資金來源嗎？</h2>
+  <p>目前不行，這是刻意的。MoneyFlow 把卡費視為支付工具而不是借貸：刷卡就記一般支出（分類、預算照常計算），繳卡費不必另外記帳。</p>
+
+  <h2 style="font-size:.98rem">App 鎖忘記怎麼辦？</h2>
+  <p>App 鎖用的是裝置本身的 Face ID／Touch ID 或密碼，沒有另外的密碼要記。若裝置密碼被移除，App 鎖會自動放行，避免你被鎖在自己的帳本外面。</p>
+</section>
+
+<hr>
+
+<header id="english">
+  <h1>MoneyFlow Support</h1>
+  <p class="sub">Questions, suggestions, or something that doesn't work — we'd like to hear it.</p>
+</header>
+
+<section class="contact">
+  <h2>Contact</h2>
+  <p>Email: <a href="mailto:twithmemmh@gmail.com">twithmemmh@gmail.com</a></p>
+  <p>Including your iOS version and app version (Settings → About → Version) saves us a round trip.</p>
+</section>
+
+<section>
+  <h2>Frequently asked</h2>
+
+  <h2 style="font-size:.98rem">Where is my data, and who can see it?</h2>
+  <p>On your device, and synced between your own devices through your own iCloud account. It lives in Apple's CloudKit private database, protected by your Apple ID — the developer has no route to it. We cannot read it, export it, or even tell whether you use the app. See the <a href="./">privacy policy</a>.</p>
+
+  <h2 style="font-size:.98rem">Will I lose my data if I switch phones or delete the app?</h2>
+  <p>No. Sign in to the same iCloud account on the new device, open the app, and give it a moment — your ledger comes back.</p>
+
+  <h2 style="font-size:.98rem">My two devices aren't syncing.</h2>
+  <p>Check that both are signed in to the same iCloud account (Settings → your name at the top) and that iCloud is enabled. A freshly installed device takes a little while on its first sync, longer on a weak connection. If nothing arrives after a long wait, fully quit the app and open it again.</p>
+
+  <h2 style="font-size:.98rem">Why aren't foreign-currency assets converted to my main currency?</h2>
+  <p>Conversion needs live exchange rates, which means calling out to a third-party service. We chose to make no outbound requests at all, so net worth is subtotalled per currency instead — one convenience traded away to keep one fewer path for your data to travel.</p>
+
+  <h2 style="font-size:.98rem">Can I use a credit card as a funding source?</h2>
+  <p>Not currently, and that's deliberate. MoneyFlow treats card spending as a payment method rather than borrowing: record the purchase as a normal expense (categories and budgets work as usual), and paying the bill needs no entry at all.</p>
+
+  <h2 style="font-size:.98rem">What if App Lock won't let me in?</h2>
+  <p>App Lock uses your device's own Face ID / Touch ID or passcode — there's no separate password to remember. If the device passcode is removed, App Lock steps aside rather than locking you out of your own ledger.</p>
+</section>
+
+<footer>MoneyFlow · <a href="./">隱私政策 / Privacy Policy</a></footer>
+
+</main>
+</body>
+</html>
